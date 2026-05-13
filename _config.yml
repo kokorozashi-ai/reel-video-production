@@ -1,0 +1,17 @@
+# GitHub Pages（Jekyll）設定
+title: "AI×HyperFramesで作る縦型リール動画制作スキル"
+description: "ChatGPT × Google Labs × Claude Code で、28秒の縦型リールを企画から公開まで一気通貫"
+theme: jekyll-theme-cayman
+
+show_downloads: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - .DS_Store
+  - "*.zip"
+
+lang: ja
